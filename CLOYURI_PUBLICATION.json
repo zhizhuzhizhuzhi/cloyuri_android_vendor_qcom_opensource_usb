@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/usb",
+  "repository": "cloyuri_android_vendor_qcom_opensource_usb",
+  "source_revision": "6d6b6bfc2f1c7cef0e828b62eec7db9cbda8b393",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
